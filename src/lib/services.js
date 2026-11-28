@@ -70,12 +70,12 @@ export const serviceGroups = [
         items: [
             'Janitorial & Facility Management',
             'Industrial & Commercial Cleaning',
+            'Interior Design, Space Planning & Fit-Out Solutions',
+            'Building Renovation & Refurbishment Support',
             'Catering & Hospitality Services',
             'Camp & Accommodation Support',
             'Logistics, Warehousing & Distribution',
             'Waste Management & Sanitation',
-            'Interior Design, Space Planning & Fit-Out Solutions',
-            'Building Renovation & Refurbishment Support',
         ],
         images: [
             {
