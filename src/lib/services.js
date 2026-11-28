@@ -2,6 +2,7 @@
  * src/lib/services.js
  * Procurement & Supply Capabilities shown in the services section.
  * The footer links to each group by its `slug`, so keep slugs stable.
+ * Items appear on the site in the order listed here.
  * Photos are free-licence Unsplash images saved in public/assets/services.
  */
 
