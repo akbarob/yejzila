@@ -69,6 +69,12 @@ export function buildSiteJsonLd() {
                 contactPoint: [
                     {
                         '@type': 'ContactPoint',
+                        email: 'procurement@yejzila.com',
+                        contactType: 'sales',
+                        areaServed: 'NG',
+                    },
+                    {
+                        '@type': 'ContactPoint',
                         telephone: '+234-903-614-3222',
                         contactType: 'customer service',
                         areaServed: 'NG',
