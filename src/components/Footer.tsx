@@ -140,11 +140,19 @@ export default function Footer() {
                                 <div className='bg-primary100/10 p-2.5 rounded-lg shrink-0 mt-1'>
                                     <Envelope size={18} weight='duotone' className='text-primary100' />
                                 </div>
-                                <div className='flex flex-col'>
-                                    <span className='text-[10px] font-bold text-gray-500 uppercase tracking-tighter'>Email Us</span>
-                                    <a href='mailto:info@yejzila.com' className='text-sm text-gray-300 hover:text-primary100 transition-colors font-semibold'>
-                                        info@yejzila.com
-                                    </a>
+                                <div className='flex flex-col gap-3'>
+                                    <div className='flex flex-col'>
+                                        <span className='text-[10px] font-bold text-gray-500 uppercase tracking-tighter'>General Enquiries</span>
+                                        <a href='mailto:info@yejzila.com' className='text-sm text-gray-300 hover:text-primary100 transition-colors font-semibold'>
+                                            info@yejzila.com
+                                        </a>
+                                    </div>
+                                    <div className='flex flex-col'>
+                                        <span className='text-[10px] font-bold text-gray-500 uppercase tracking-tighter'>Procurement &amp; Supply Enquiries</span>
+                                        <a href='mailto:procurement@yejzila.com' className='text-sm text-gray-300 hover:text-primary100 transition-colors font-semibold'>
+                                            procurement@yejzila.com
+                                        </a>
+                                    </div>
                                 </div>
                             </li>
                             <li className='flex items-start gap-4'>
