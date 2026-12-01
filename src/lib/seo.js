@@ -61,9 +61,9 @@ export function buildSiteJsonLd() {
                 email: 'info@yejzila.com',
                 address: {
                     '@type': 'PostalAddress',
-                    streetAddress:
-                        '40 Shedrack Avenue, Apamini Estate, Rockword Junction, Elelenwo',
+                    streetAddress: '14 Opobo Crescent, GRA 1',
                     addressLocality: 'Port Harcourt',
+                    addressRegion: 'Rivers State',
                     addressCountry: 'NG',
                 },
                 contactPoint: [

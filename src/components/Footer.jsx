@@ -36,12 +36,11 @@ export default function Footer() {
                     <p>
                         Address:{' '}
                         <a
-                            href='https://maps.google.com/?q=40+Shedrack+Avenue,+Apamini+Estate,+Rockword+Junction,+Elelenwo,+Port+Harcourt'
+                            href='https://maps.google.com/?q=14+Opobo+Crescent,+GRA+1,+Port+Harcourt,+Rivers+State,+Nigeria'
                             target='_blank'
                             rel='noopener noreferrer'>
-                            40 Shedrack Avenue, <br /> Apamini Estate,
-                            <br /> Rockword Junction, <br /> Elelenwo, Port
-                            Harcourt
+                            14 Opobo Crescent, <br /> GRA 1, Port Harcourt,
+                            <br /> Rivers State, Nigeria
                         </a>
                     </p>
 
